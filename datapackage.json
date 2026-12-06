@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
   "title": "Media Types",
   "name": "media-types",
   "description": "List of Media Types, Media Subtypes, and their extensions.",
