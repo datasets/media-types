@@ -133,6 +133,7 @@ application/dash+xml,application,dash+xml,http://www.iana.org/assignments/media-
 application/dash-patch+xml,application,dash-patch+xml,http://www.iana.org/assignments/media-types/application/dash-patch+xml,
 application/dashdelta,application,dashdelta,http://www.iana.org/assignments/media-types/application/dashdelta,
 application/davmount+xml,application,davmount+xml,http://www.iana.org/assignments/media-types/application/davmount+xml,davmount
+application/dc+sd-jwt,application,dc+sd-jwt,http://www.iana.org/assignments/media-types/application/dc+sd-jwt,
 application/dca-rft,application,dca-rft,http://www.iana.org/assignments/media-types/application/dca-rft,
 application/DCD,application,DCD,http://www.iana.org/assignments/media-types/application/DCD,
 application/dec-dx,application,dec-dx,http://www.iana.org/assignments/media-types/application/dec-dx,
