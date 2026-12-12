@@ -108,7 +108,10 @@
           "y": {
             "field": "Type",
             "type": "nominal",
-            "sort": "-x",
+            "sort": {
+              "field": "types",
+              "order": "descending"
+            },
             "axis": {
               "title": null
             }
@@ -118,7 +121,8 @@
             "type": "quantitative",
             "axis": {
               "title": "Registered media types",
-              "format": ",d"
+              "format": ",d",
+              "tickCount": 5
             }
           },
           "tooltip": [
