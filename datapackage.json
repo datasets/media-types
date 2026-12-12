@@ -6,7 +6,7 @@
   },
   "title": "Media types (MIME types) and file extensions",
   "name": "media-types",
-  "description": "About 2,400 media types are registered, and three in four are 'application' formats; more than half belong to a single vendor (the vnd. types). The official IANA list of media types (MIME types) with their registration pages and common file extensions, refreshed weekly.",
+  "description": "About 2,400 media types are registered, and three in four are 'application' formats; more than half are vendor-specific (the vnd. types). The official IANA list of media types (MIME types) with their registration pages and common file extensions, refreshed weekly.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",

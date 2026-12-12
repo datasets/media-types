@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/media-types"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-About 2,400 media types are registered, and three in four are 'application' formats; more than half belong to a single vendor (the vnd. types). The official IANA list of media types (MIME types) with their registration pages and common file extensions, refreshed weekly.
+About 2,400 media types are registered, and three in four are 'application' formats; more than half are vendor-specific (the vnd. types). The official IANA list of media types (MIME types) with their registration pages and common file extensions, refreshed weekly.
 
 ## Data
 
