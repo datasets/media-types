@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
-  "title": "Media Types",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "title": "Media types (MIME types) and file extensions",
   "name": "media-types",
-  "description": "List of Media Types, Media Subtypes, and their extensions.",
+  "description": "About 2,400 media types are registered, and three in four are 'application' formats; more than half belong to a single vendor (the vnd. types). The official IANA list of media types (MIME types) with their registration pages and common file extensions, refreshed weekly.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -50,5 +54,88 @@
       }
     }
   ],
-  "collection": "reference-data"
+  "collection": "reference-data",
+  "views": [
+    {
+      "name": "types-by-top-level",
+      "title": "Three in four registered media types are application formats",
+      "description": "Number of IANA-registered media types under each top-level type.",
+      "resources": [
+        "media-types"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 280,
+        "transform": [
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "types"
+              }
+            ],
+            "groupby": [
+              "Type"
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "text": {
+                "field": "types",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "Type",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "types",
+            "type": "quantitative",
+            "axis": {
+              "title": "Registered media types",
+              "format": ",d"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Type",
+              "type": "nominal",
+              "title": "Top-level type"
+            },
+            {
+              "field": "types",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Registered media types"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
