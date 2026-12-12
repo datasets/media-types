@@ -78,54 +78,13 @@
             "groupby": [
               "Type"
             ]
-          },
-          {
-            "window": [
-              {
-                "op": "row_number",
-                "as": "rank"
-              }
-            ],
-            "sort": [
-              {
-                "field": "types",
-                "order": "descending"
-              }
-            ]
-          }
-        ],
-        "layer": [
-          {
-            "mark": {
-              "type": "bar",
-              "color": "#111827"
-            }
-          },
-          {
-            "mark": {
-              "type": "text",
-              "align": "left",
-              "dx": 4,
-              "fontSize": 11,
-              "color": "#555"
-            },
-            "encoding": {
-              "text": {
-                "field": "types",
-                "type": "quantitative",
-                "format": ","
-              }
-            }
           }
         ],
         "encoding": {
           "y": {
             "field": "Type",
             "type": "nominal",
-            "sort": {
-              "field": "rank",
-              "order": "ascending"
-            },
+            "sort": "-x",
             "axis": {
               "title": null
             }
@@ -152,6 +111,10 @@
               "title": "Registered media types"
             }
           ]
+        },
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
         }
       }
     }
