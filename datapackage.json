@@ -78,6 +78,20 @@
             "groupby": [
               "Type"
             ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "types",
+                "order": "descending"
+              }
+            ]
           }
         ],
         "layer": [
@@ -109,8 +123,8 @@
             "field": "Type",
             "type": "nominal",
             "sort": {
-              "field": "types",
-              "order": "descending"
+              "field": "rank",
+              "order": "ascending"
             },
             "axis": {
               "title": null
