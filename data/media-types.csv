@@ -2069,6 +2069,7 @@ image/vnd.djvu,image,vnd.djvu,http://www.iana.org/assignments/media-types/image/
 image/vnd.dwg,image,vnd.dwg,http://www.iana.org/assignments/media-types/image/vnd.dwg,dwg
 image/vnd.dxf,image,vnd.dxf,http://www.iana.org/assignments/media-types/image/vnd.dxf,dxf
 image/vnd.dvb.subtitle,image,vnd.dvb.subtitle,http://www.iana.org/assignments/media-types/image/vnd.dvb.subtitle,sub
+image/vnd.fabrictd.fraw,image,vnd.fabrictd.fraw,http://www.iana.org/assignments/media-types/image/vnd.fabrictd.fraw,
 image/vnd.fastbidsheet,image,vnd.fastbidsheet,http://www.iana.org/assignments/media-types/image/vnd.fastbidsheet,fbs
 image/vnd.fpx,image,vnd.fpx,http://www.iana.org/assignments/media-types/image/vnd.fpx,fpx
 image/vnd.fst,image,vnd.fst,http://www.iana.org/assignments/media-types/image/vnd.fst,fst
