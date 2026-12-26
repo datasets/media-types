@@ -23,20 +23,10 @@ def extension_append():
             # Extract MIME type and extensions
             parts = line.split()
             if len(parts) > 1:
-                mime_type = parts[0]
-                extensions = parts[1:]
-                # Add to dictionary
-                for ext in extensions:
-                    if ext not in extension_mime_types:
-                        extension_mime_types[mime_type] = ext
-                    else:
-                        # Handle multiple MIME types for a single extension
-                        if isinstance(extension_mime_types[ext], list):
-                            extension_mime_types[mime_type].append(ext)
-                        else:
-                            extension_mime_types[mime_type] = [extension_mime_types[mime_type], ext]
+                # Every extension Apache lists for the type, for example "doc dot"
+                extension_mime_types[parts[0]] = ' '.join(parts[1:])
     else:
-        print("Failed to fetch MIME types file.")
+        raise SystemExit("Failed to fetch MIME types file.")
 
 def process_data(data, type):
     global extension_mime_types

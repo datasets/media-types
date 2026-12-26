@@ -4,7 +4,7 @@ About 2,400 media types are registered, and three in four are 'application' form
 
 ## Data
 
-The details of the Media Types and Media Subtypes are taken from the [official registry of Media Types](http://www.iana.org/assignments/media-types/media-types.xhtml) maintained by IANA. The extension details are taken [the website](https://github.com/apache/httpd/blob/trunk/docs/conf/mime.types) of the Apache Software Foundation .
+The details of the Media Types and Media Subtypes are taken from the [official registry of Media Types](http://www.iana.org/assignments/media-types/media-types.xhtml) maintained by IANA. The file extensions come from the [list](https://github.com/apache/httpd/blob/trunk/docs/conf/mime.types) that the Apache web server uses, with a space between them where a type has several (`doc dot`). Until December 2026 this file showed only the last one.
 
 ## Preparation
 

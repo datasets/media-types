@@ -231,7 +231,7 @@ application/index.cmd,application,index.cmd,http://www.iana.org/assignments/medi
 application/index.obj,application,index.obj,http://www.iana.org/assignments/media-types/application/index.obj,
 application/index.response,application,index.response,http://www.iana.org/assignments/media-types/application/index.response,
 application/index.vnd,application,index.vnd,http://www.iana.org/assignments/media-types/application/index.vnd,
-application/inkml+xml,application,inkml+xml,http://www.iana.org/assignments/media-types/application/inkml+xml,inkml
+application/inkml+xml,application,inkml+xml,http://www.iana.org/assignments/media-types/application/inkml+xml,ink inkml
 application/IOTP,application,IOTP,http://www.iana.org/assignments/media-types/application/IOTP,
 application/ipfix,application,ipfix,http://www.iana.org/assignments/media-types/application/ipfix,ipfix
 application/ipp,application,ipp,http://www.iana.org/assignments/media-types/application/ipp,
@@ -276,7 +276,7 @@ application/mads+xml,application,mads+xml,http://www.iana.org/assignments/media-
 application/manifest+json,application,manifest+json,http://www.iana.org/assignments/media-types/application/manifest+json,
 application/marc,application,marc,http://www.iana.org/assignments/media-types/application/marc,mrc
 application/marcxml+xml,application,marcxml+xml,http://www.iana.org/assignments/media-types/application/marcxml+xml,mrcx
-application/mathematica,application,mathematica,http://www.iana.org/assignments/media-types/application/mathematica,mb
+application/mathematica,application,mathematica,http://www.iana.org/assignments/media-types/application/mathematica,ma nb mb
 application/mathml+xml,application,mathml+xml,http://www.iana.org/assignments/media-types/application/mathml+xml,mathml
 application/mathml-content+xml,application,mathml-content+xml,http://www.iana.org/assignments/media-types/application/mathml-content+xml,
 application/mathml-presentation+xml,application,mathml-presentation+xml,http://www.iana.org/assignments/media-types/application/mathml-presentation+xml,
@@ -311,7 +311,7 @@ application/moss-keys,application,moss-keys,http://www.iana.org/assignments/medi
 application/moss-signature,application,moss-signature,http://www.iana.org/assignments/media-types/application/moss-signature,
 application/mosskey-data,application,mosskey-data,http://www.iana.org/assignments/media-types/application/mosskey-data,
 application/mosskey-request,application,mosskey-request,http://www.iana.org/assignments/media-types/application/mosskey-request,
-application/mp21,application,mp21,http://www.iana.org/assignments/media-types/application/mp21,mp21
+application/mp21,application,mp21,http://www.iana.org/assignments/media-types/application/mp21,m21 mp21
 application/mp4,application,mp4,http://www.iana.org/assignments/media-types/application/mp4,mp4s
 application/mpeg4-generic,application,mpeg4-generic,http://www.iana.org/assignments/media-types/application/mpeg4-generic,
 application/mpeg4-iod,application,mpeg4-iod,http://www.iana.org/assignments/media-types/application/mpeg4-iod,
@@ -320,7 +320,7 @@ application/mrb-consumer+xml,application,mrb-consumer+xml,http://www.iana.org/as
 application/mrb-publish+xml,application,mrb-publish+xml,http://www.iana.org/assignments/media-types/application/mrb-publish+xml,
 application/msc-ivr+xml,application,msc-ivr+xml,http://www.iana.org/assignments/media-types/application/msc-ivr+xml,
 application/msc-mixer+xml,application,msc-mixer+xml,http://www.iana.org/assignments/media-types/application/msc-mixer+xml,
-application/msword,application,msword,http://www.iana.org/assignments/media-types/application/msword,dot
+application/msword,application,msword,http://www.iana.org/assignments/media-types/application/msword,doc dot
 application/mud+json,application,mud+json,http://www.iana.org/assignments/media-types/application/mud+json,
 application/multipart-core,application,multipart-core,http://www.iana.org/assignments/media-types/application/multipart-core,
 application/mxf,application,mxf,http://www.iana.org/assignments/media-types/application/mxf,mxf
@@ -337,7 +337,7 @@ application/oauth-authz-req+jwt,application,oauth-authz-req+jwt,http://www.iana.
 application/oblivious-dns-message,application,oblivious-dns-message,http://www.iana.org/assignments/media-types/application/oblivious-dns-message,
 application/ocsp-request,application,ocsp-request,http://www.iana.org/assignments/media-types/application/ocsp-request,
 application/ocsp-response,application,ocsp-response,http://www.iana.org/assignments/media-types/application/ocsp-response,
-application/octet-stream,application,octet-stream,http://www.iana.org/assignments/media-types/application/octet-stream,deploy
+application/octet-stream,application,octet-stream,http://www.iana.org/assignments/media-types/application/octet-stream,bin dms lrf mar so dist distz pkg bpk dump elc deploy
 application/ODA,application,ODA,http://www.iana.org/assignments/media-types/application/ODA,
 application/odm+xml,application,odm+xml,http://www.iana.org/assignments/media-types/application/odm+xml,
 application/ODX,application,ODX,http://www.iana.org/assignments/media-types/application/ODX,
@@ -358,11 +358,11 @@ application/PDX,application,PDX,http://www.iana.org/assignments/media-types/appl
 application/pem-certificate-chain,application,pem-certificate-chain,http://www.iana.org/assignments/media-types/application/pem-certificate-chain,
 application/pgp-encrypted,application,pgp-encrypted,http://www.iana.org/assignments/media-types/application/pgp-encrypted,pgp
 application/pgp-keys,application,pgp-keys,http://www.iana.org/assignments/media-types/application/pgp-keys,
-application/pgp-signature,application,pgp-signature,http://www.iana.org/assignments/media-types/application/pgp-signature,sig
+application/pgp-signature,application,pgp-signature,http://www.iana.org/assignments/media-types/application/pgp-signature,asc sig
 application/pidf-diff+xml,application,pidf-diff+xml,http://www.iana.org/assignments/media-types/application/pidf-diff+xml,
 application/pidf+xml,application,pidf+xml,http://www.iana.org/assignments/media-types/application/pidf+xml,
 application/pkcs10,application,pkcs10,http://www.iana.org/assignments/media-types/application/pkcs10,p10
-application/pkcs7-mime,application,pkcs7-mime,http://www.iana.org/assignments/media-types/application/pkcs7-mime,p7c
+application/pkcs7-mime,application,pkcs7-mime,http://www.iana.org/assignments/media-types/application/pkcs7-mime,p7m p7c
 application/pkcs7-signature,application,pkcs7-signature,http://www.iana.org/assignments/media-types/application/pkcs7-signature,p7s
 application/pkcs8,application,pkcs8,http://www.iana.org/assignments/media-types/application/pkcs8,p8
 application/pkcs8-encrypted,application,pkcs8-encrypted,http://www.iana.org/assignments/media-types/application/pkcs8-encrypted,
@@ -374,7 +374,7 @@ application/pkix-pkipath,application,pkix-pkipath,http://www.iana.org/assignment
 application/pkixcmp,application,pkixcmp,http://www.iana.org/assignments/media-types/application/pkixcmp,pki
 application/pls+xml,application,pls+xml,http://www.iana.org/assignments/media-types/application/pls+xml,pls
 application/poc-settings+xml,application,poc-settings+xml,http://www.iana.org/assignments/media-types/application/poc-settings+xml,
-application/postscript,application,postscript,http://www.iana.org/assignments/media-types/application/postscript,ps
+application/postscript,application,postscript,http://www.iana.org/assignments/media-types/application/postscript,ai eps ps
 application/ppsp-tracker+json,application,ppsp-tracker+json,http://www.iana.org/assignments/media-types/application/ppsp-tracker+json,
 application/private-token-issuer-directory,application,private-token-issuer-directory,http://www.iana.org/assignments/media-types/application/private-token-issuer-directory,
 application/private-token-request,application,private-token-request,http://www.iana.org/assignments/media-types/application/private-token-request,
@@ -414,6 +414,7 @@ application/roughtime-server+json,application,roughtime-server+json,http://www.i
 application/route-apd+xml,application,route-apd+xml,http://www.iana.org/assignments/media-types/application/route-apd+xml,
 application/route-s-tsid+xml,application,route-s-tsid+xml,http://www.iana.org/assignments/media-types/application/route-s-tsid+xml,
 application/route-usd+xml,application,route-usd+xml,http://www.iana.org/assignments/media-types/application/route-usd+xml,
+application/rpki-aspa,application,rpki-aspa,http://www.iana.org/assignments/media-types/application/rpki-aspa,
 application/rpki-ccr,application,rpki-ccr,http://www.iana.org/assignments/media-types/application/rpki-ccr,
 application/rpki-ccr+gzip,application,rpki-ccr+gzip,http://www.iana.org/assignments/media-types/application/rpki-ccr+gzip,
 application/QSIG,application,QSIG,http://www.iana.org/assignments/media-types/application/QSIG,
@@ -487,7 +488,7 @@ application/simpleSymbolContainer,application,simpleSymbolContainer,http://www.i
 application/sipc,application,sipc,http://www.iana.org/assignments/media-types/application/sipc,
 application/slate,application,slate,http://www.iana.org/assignments/media-types/application/slate,
 application/smil,application,smil (OBSOLETED in favor of application/smil+xml),http://www.iana.org/assignments/media-types/application/smil (OBSOLETED in favor of application/smil+xml),
-application/smil+xml,application,smil+xml,http://www.iana.org/assignments/media-types/application/smil+xml,smil
+application/smil+xml,application,smil+xml,http://www.iana.org/assignments/media-types/application/smil+xml,smi smil
 application/smpte336m,application,smpte336m,http://www.iana.org/assignments/media-types/application/smpte336m,
 application/soap+fastinfoset,application,soap+fastinfoset,http://www.iana.org/assignments/media-types/application/soap+fastinfoset,
 application/soap+xml,application,soap+xml,http://www.iana.org/assignments/media-types/application/soap+xml,
@@ -526,7 +527,7 @@ application/tamp-update-confirm,application,tamp-update-confirm,http://www.iana.
 application/taxii+json,application,taxii+json,http://www.iana.org/assignments/media-types/application/taxii+json,
 application/td+json,application,td+json,http://www.iana.org/assignments/media-types/application/td+json,
 application/teep+cbor,application,teep+cbor,http://www.iana.org/assignments/media-types/application/teep+cbor,
-application/tei+xml,application,tei+xml,http://www.iana.org/assignments/media-types/application/tei+xml,teicorpus
+application/tei+xml,application,tei+xml,http://www.iana.org/assignments/media-types/application/tei+xml,tei teicorpus
 application/TETRA_ISI,application,TETRA_ISI,http://www.iana.org/assignments/media-types/application/TETRA_ISI,
 application/texinfo,application,texinfo,http://www.iana.org/assignments/media-types/application/texinfo,
 application/thraud+xml,application,thraud+xml,http://www.iana.org/assignments/media-types/application/thraud+xml,tfi
@@ -649,12 +650,12 @@ application/vnd.3gpp.srvcc-ext+xml,application,vnd.3gpp.srvcc-ext+xml,http://www
 application/vnd.3gpp.SRVCC-info+xml,application,vnd.3gpp.SRVCC-info+xml,http://www.iana.org/assignments/media-types/application/vnd.3gpp.SRVCC-info+xml,
 application/vnd.3gpp.state-and-event-info+xml,application,vnd.3gpp.state-and-event-info+xml,http://www.iana.org/assignments/media-types/application/vnd.3gpp.state-and-event-info+xml,
 application/vnd.3gpp.ussd+xml,application,vnd.3gpp.ussd+xml,http://www.iana.org/assignments/media-types/application/vnd.3gpp.ussd+xml,
+application/vnd.3gpp.v2x,application,vnd.3gpp.v2x,http://www.iana.org/assignments/media-types/application/vnd.3gpp.v2x,
 application/vnd.3gpp.vae-info+xml,application,vnd.3gpp.vae-info+xml,http://www.iana.org/assignments/media-types/application/vnd.3gpp.vae-info+xml,
 application/vnd.3gpp-v2x-local-service-information,application,vnd.3gpp-v2x-local-service-information,http://www.iana.org/assignments/media-types/application/vnd.3gpp-v2x-local-service-information,
 application/vnd.3gpp2.bcmcsinfo+xml,application,vnd.3gpp2.bcmcsinfo+xml,http://www.iana.org/assignments/media-types/application/vnd.3gpp2.bcmcsinfo+xml,
 application/vnd.3gpp2.sms,application,vnd.3gpp2.sms,http://www.iana.org/assignments/media-types/application/vnd.3gpp2.sms,
 application/vnd.3gpp2.tcap,application,vnd.3gpp2.tcap,http://www.iana.org/assignments/media-types/application/vnd.3gpp2.tcap,tcap
-application/vnd.3gpp.v2x,application,vnd.3gpp.v2x,http://www.iana.org/assignments/media-types/application/vnd.3gpp.v2x,
 application/vnd.3lightssoftware.imagescal,application,vnd.3lightssoftware.imagescal,http://www.iana.org/assignments/media-types/application/vnd.3lightssoftware.imagescal,
 application/vnd.3M.Post-it-Notes,application,vnd.3M.Post-it-Notes,http://www.iana.org/assignments/media-types/application/vnd.3M.Post-it-Notes,
 application/vnd.abdalsecuritygroup.lockbox,application,vnd.abdalsecuritygroup.lockbox,http://www.iana.org/assignments/media-types/application/vnd.abdalsecuritygroup.lockbox,
@@ -663,10 +664,10 @@ application/vnd.accpac.simply.imp,application,vnd.accpac.simply.imp,http://www.i
 application/vnd.acm.addressxfer+json,application,vnd.acm.addressxfer+json,http://www.iana.org/assignments/media-types/application/vnd.acm.addressxfer+json,
 application/vnd.acm.chatbot+json,application,vnd.acm.chatbot+json,http://www.iana.org/assignments/media-types/application/vnd.acm.chatbot+json,
 application/vnd.acucobol,application,vnd.acucobol,http://www.iana.org/assignments/media-types/application/vnd.acucobol,acu
-application/vnd.acucorp,application,vnd.acucorp,http://www.iana.org/assignments/media-types/application/vnd.acucorp,acutc
+application/vnd.acucorp,application,vnd.acucorp,http://www.iana.org/assignments/media-types/application/vnd.acucorp,atc acutc
 application/vnd.adobe.flash.movie,application,vnd.adobe.flash.movie,http://www.iana.org/assignments/media-types/application/vnd.adobe.flash.movie,
 application/vnd.adobe.formscentral.fcdt,application,vnd.adobe.formscentral.fcdt,http://www.iana.org/assignments/media-types/application/vnd.adobe.formscentral.fcdt,fcdt
-application/vnd.adobe.fxp,application,vnd.adobe.fxp,http://www.iana.org/assignments/media-types/application/vnd.adobe.fxp,fxpl
+application/vnd.adobe.fxp,application,vnd.adobe.fxp,http://www.iana.org/assignments/media-types/application/vnd.adobe.fxp,fxp fxpl
 application/vnd.adobe.partial-upload,application,vnd.adobe.partial-upload,http://www.iana.org/assignments/media-types/application/vnd.adobe.partial-upload,
 application/vnd.adobe.xdp+xml,application,vnd.adobe.xdp+xml,http://www.iana.org/assignments/media-types/application/vnd.adobe.xdp+xml,xdp
 application/vnd.aep+zip,application,vnd.aep+zip,http://www.iana.org/assignments/media-types/application/vnd.aep+zip,
@@ -774,7 +775,7 @@ application/vnd.cirpack.isdn-ext,application,vnd.cirpack.isdn-ext,http://www.ian
 application/vnd.citationstyles.style+xml,application,vnd.citationstyles.style+xml,http://www.iana.org/assignments/media-types/application/vnd.citationstyles.style+xml,
 application/vnd.claymore,application,vnd.claymore,http://www.iana.org/assignments/media-types/application/vnd.claymore,cla
 application/vnd.cloanto.rp9,application,vnd.cloanto.rp9,http://www.iana.org/assignments/media-types/application/vnd.cloanto.rp9,rp9
-application/vnd.clonk.c4group,application,vnd.clonk.c4group,http://www.iana.org/assignments/media-types/application/vnd.clonk.c4group,c4u
+application/vnd.clonk.c4group,application,vnd.clonk.c4group,http://www.iana.org/assignments/media-types/application/vnd.clonk.c4group,c4g c4d c4f c4p c4u
 application/vnd.cluetrust.cartomobile-config,application,vnd.cluetrust.cartomobile-config,http://www.iana.org/assignments/media-types/application/vnd.cluetrust.cartomobile-config,c11amc
 application/vnd.cluetrust.cartomobile-config-pkg,application,vnd.cluetrust.cartomobile-config-pkg,http://www.iana.org/assignments/media-types/application/vnd.cluetrust.cartomobile-config-pkg,c11amz
 application/vnd.cmmf-configuration-information+json,application,vnd.cmmf-configuration-information+json,http://www.iana.org/assignments/media-types/application/vnd.cmmf-configuration-information+json,
@@ -839,10 +840,10 @@ application/vnd.dataresource+json,application,vnd.dataresource+json,http://www.i
 application/vnd.dbf,application,vnd.dbf,http://www.iana.org/assignments/media-types/application/vnd.dbf,
 application/vnd.dcmp+xml,application,vnd.dcmp+xml,http://www.iana.org/assignments/media-types/application/vnd.dcmp+xml,
 application/vnd.debian.binary-package,application,vnd.debian.binary-package,http://www.iana.org/assignments/media-types/application/vnd.debian.binary-package,
-application/vnd.dece.data,application,vnd.dece.data,http://www.iana.org/assignments/media-types/application/vnd.dece.data,uvvd
-application/vnd.dece.ttml+xml,application,vnd.dece.ttml+xml,http://www.iana.org/assignments/media-types/application/vnd.dece.ttml+xml,uvvt
-application/vnd.dece.unspecified,application,vnd.dece.unspecified,http://www.iana.org/assignments/media-types/application/vnd.dece.unspecified,uvvx
-application/vnd.dece.zip,application,vnd.dece.zip,http://www.iana.org/assignments/media-types/application/vnd.dece.zip,uvvz
+application/vnd.dece.data,application,vnd.dece.data,http://www.iana.org/assignments/media-types/application/vnd.dece.data,uvf uvvf uvd uvvd
+application/vnd.dece.ttml+xml,application,vnd.dece.ttml+xml,http://www.iana.org/assignments/media-types/application/vnd.dece.ttml+xml,uvt uvvt
+application/vnd.dece.unspecified,application,vnd.dece.unspecified,http://www.iana.org/assignments/media-types/application/vnd.dece.unspecified,uvx uvvx
+application/vnd.dece.zip,application,vnd.dece.zip,http://www.iana.org/assignments/media-types/application/vnd.dece.zip,uvz uvvz
 application/vnd.deckyard.deck,application,vnd.deckyard.deck,http://www.iana.org/assignments/media-types/application/vnd.deckyard.deck,
 application/vnd.denovo.fcselayout-link,application,vnd.denovo.fcselayout-link,http://www.iana.org/assignments/media-types/application/vnd.denovo.fcselayout-link,fe_launch
 application/vnd.desmume.movie,application,vnd.desmume.movie,http://www.iana.org/assignments/media-types/application/vnd.desmume.movie,
@@ -915,7 +916,7 @@ application/vnd.epson.ssf,application,vnd.epson.ssf,http://www.iana.org/assignme
 application/vnd.ericsson.quickcall,application,vnd.ericsson.quickcall,http://www.iana.org/assignments/media-types/application/vnd.ericsson.quickcall,
 application/vnd.erofs,application,vnd.erofs,http://www.iana.org/assignments/media-types/application/vnd.erofs,
 application/vnd.espass-espass+zip,application,vnd.espass-espass+zip,http://www.iana.org/assignments/media-types/application/vnd.espass-espass+zip,
-application/vnd.eszigno3+xml,application,vnd.eszigno3+xml,http://www.iana.org/assignments/media-types/application/vnd.eszigno3+xml,et3
+application/vnd.eszigno3+xml,application,vnd.eszigno3+xml,http://www.iana.org/assignments/media-types/application/vnd.eszigno3+xml,es3 et3
 application/vnd.etsi.aoc+xml,application,vnd.etsi.aoc+xml,http://www.iana.org/assignments/media-types/application/vnd.etsi.aoc+xml,
 application/vnd.etsi.asic-s+zip,application,vnd.etsi.asic-s+zip,http://www.iana.org/assignments/media-types/application/vnd.etsi.asic-s+zip,
 application/vnd.etsi.asic-e+zip,application,vnd.etsi.asic-e+zip,http://www.iana.org/assignments/media-types/application/vnd.etsi.asic-e+zip,
@@ -957,7 +958,7 @@ application/vnd.fafm+yaml,application,vnd.fafm+yaml,http://www.iana.org/assignme
 application/vnd.fastcopy-disk-image,application,vnd.fastcopy-disk-image,http://www.iana.org/assignments/media-types/application/vnd.fastcopy-disk-image,
 application/vnd.familysearch.gedcom+zip,application,vnd.familysearch.gedcom+zip,http://www.iana.org/assignments/media-types/application/vnd.familysearch.gedcom+zip,
 application/vnd.fdsn.mseed,application,vnd.fdsn.mseed,http://www.iana.org/assignments/media-types/application/vnd.fdsn.mseed,mseed
-application/vnd.fdsn.seed,application,vnd.fdsn.seed,http://www.iana.org/assignments/media-types/application/vnd.fdsn.seed,dataless
+application/vnd.fdsn.seed,application,vnd.fdsn.seed,http://www.iana.org/assignments/media-types/application/vnd.fdsn.seed,seed dataless
 application/vnd.fdsn.stationxml+xml,application,vnd.fdsn.stationxml+xml,http://www.iana.org/assignments/media-types/application/vnd.fdsn.stationxml+xml,
 application/vnd.ffsns,application,vnd.ffsns,http://www.iana.org/assignments/media-types/application/vnd.ffsns,
 application/vnd.fgb,application,vnd.fgb,http://www.iana.org/assignments/media-types/application/vnd.fgb,
@@ -972,7 +973,7 @@ application/vnd.FloGraphIt,application,vnd.FloGraphIt,http://www.iana.org/assign
 application/vnd.fluxtime.clip,application,vnd.fluxtime.clip,http://www.iana.org/assignments/media-types/application/vnd.fluxtime.clip,ftc
 application/vnd.font-fontforge-sfd,application,vnd.font-fontforge-sfd,http://www.iana.org/assignments/media-types/application/vnd.font-fontforge-sfd,
 application/vnd.foritech.container,application,vnd.foritech.container,http://www.iana.org/assignments/media-types/application/vnd.foritech.container,
-application/vnd.framemaker,application,vnd.framemaker,http://www.iana.org/assignments/media-types/application/vnd.framemaker,book
+application/vnd.framemaker,application,vnd.framemaker,http://www.iana.org/assignments/media-types/application/vnd.framemaker,fm frame maker book
 application/vnd.freelog.comic,application,vnd.freelog.comic,http://www.iana.org/assignments/media-types/application/vnd.freelog.comic,
 application/vnd.frogans.fnc,application,vnd.frogans.fnc (OBSOLETE),http://www.iana.org/assignments/media-types/application/vnd.frogans.fnc (OBSOLETE),fnc
 application/vnd.frogans.ltf,application,vnd.frogans.ltf (OBSOLETE),http://www.iana.org/assignments/media-types/application/vnd.frogans.ltf (OBSOLETE),ltf
@@ -1015,7 +1016,7 @@ application/vnd.geogebra.file,application,vnd.geogebra.file,http://www.iana.org/
 application/vnd.geogebra.pinboard,application,vnd.geogebra.pinboard,http://www.iana.org/assignments/media-types/application/vnd.geogebra.pinboard,
 application/vnd.geogebra.slides,application,vnd.geogebra.slides,http://www.iana.org/assignments/media-types/application/vnd.geogebra.slides,ggs
 application/vnd.geogebra.tool,application,vnd.geogebra.tool,http://www.iana.org/assignments/media-types/application/vnd.geogebra.tool,ggt
-application/vnd.geometry-explorer,application,vnd.geometry-explorer,http://www.iana.org/assignments/media-types/application/vnd.geometry-explorer,gre
+application/vnd.geometry-explorer,application,vnd.geometry-explorer,http://www.iana.org/assignments/media-types/application/vnd.geometry-explorer,gex gre
 application/vnd.geonext,application,vnd.geonext,http://www.iana.org/assignments/media-types/application/vnd.geonext,gxt
 application/vnd.geoplan,application,vnd.geoplan,http://www.iana.org/assignments/media-types/application/vnd.geoplan,g2w
 application/vnd.geospace,application,vnd.geospace,http://www.iana.org/assignments/media-types/application/vnd.geospace,g3w
@@ -1037,7 +1038,7 @@ application/vnd.gov.sk.e-form+zip,application,vnd.gov.sk.e-form+zip,http://www.i
 application/vnd.gov.sk.xmldatacontainer+xml,application,vnd.gov.sk.xmldatacontainer+xml,http://www.iana.org/assignments/media-types/application/vnd.gov.sk.xmldatacontainer+xml,
 application/vnd.gp3,application,vnd.gp3,http://www.iana.org/assignments/media-types/application/vnd.gp3,
 application/vnd.gpxsee.map+xml,application,vnd.gpxsee.map+xml,http://www.iana.org/assignments/media-types/application/vnd.gpxsee.map+xml,
-application/vnd.grafeq,application,vnd.grafeq,http://www.iana.org/assignments/media-types/application/vnd.grafeq,gqs
+application/vnd.grafeq,application,vnd.grafeq,http://www.iana.org/assignments/media-types/application/vnd.grafeq,gqf gqs
 application/vnd.gridmp,application,vnd.gridmp,http://www.iana.org/assignments/media-types/application/vnd.gridmp,
 application/vnd.groove-account,application,vnd.groove-account,http://www.iana.org/assignments/media-types/application/vnd.groove-account,gac
 application/vnd.groove-help,application,vnd.groove-help,http://www.iana.org/assignments/media-types/application/vnd.groove-help,ghf
@@ -1073,11 +1074,11 @@ application/vnd.hzn-3d-crossword,application,vnd.hzn-3d-crossword,http://www.ian
 application/vnd.ibm.afplinedata,application,vnd.ibm.afplinedata (OBSOLETED in favor of vnd.afpc.afplinedata),http://www.iana.org/assignments/media-types/application/vnd.ibm.afplinedata (OBSOLETED in favor of vnd.afpc.afplinedata),
 application/vnd.ibm.electronic-media,application,vnd.ibm.electronic-media,http://www.iana.org/assignments/media-types/application/vnd.ibm.electronic-media,
 application/vnd.ibm.MiniPay,application,vnd.ibm.MiniPay,http://www.iana.org/assignments/media-types/application/vnd.ibm.MiniPay,
-application/vnd.ibm.modcap,application,vnd.ibm.modcap (OBSOLETED in favor of application/vnd.afpc.modca),http://www.iana.org/assignments/media-types/application/vnd.ibm.modcap (OBSOLETED in favor of application/vnd.afpc.modca),list3820
+application/vnd.ibm.modcap,application,vnd.ibm.modcap (OBSOLETED in favor of application/vnd.afpc.modca),http://www.iana.org/assignments/media-types/application/vnd.ibm.modcap (OBSOLETED in favor of application/vnd.afpc.modca),afp listafp list3820
 application/vnd.ibm.rights-management,application,vnd.ibm.rights-management,http://www.iana.org/assignments/media-types/application/vnd.ibm.rights-management,irm
 application/vnd.ibm.secure-container,application,vnd.ibm.secure-container,http://www.iana.org/assignments/media-types/application/vnd.ibm.secure-container,sc
 application/vnd.ibus+json,application,vnd.ibus+json,http://www.iana.org/assignments/media-types/application/vnd.ibus+json,
-application/vnd.iccprofile,application,vnd.iccprofile,http://www.iana.org/assignments/media-types/application/vnd.iccprofile,icm
+application/vnd.iccprofile,application,vnd.iccprofile,http://www.iana.org/assignments/media-types/application/vnd.iccprofile,icc icm
 application/vnd.idop+zip,application,vnd.idop+zip,http://www.iana.org/assignments/media-types/application/vnd.idop+zip,
 application/vnd.ieee.1905,application,vnd.ieee.1905,http://www.iana.org/assignments/media-types/application/vnd.ieee.1905,
 application/vnd.igloader,application,vnd.igloader,http://www.iana.org/assignments/media-types/application/vnd.igloader,igl
@@ -1100,7 +1101,7 @@ application/vnd.infotech.project+xml,application,vnd.infotech.project+xml,http:/
 application/vnd.informix-visionary,application,vnd.informix-visionary (OBSOLETED in favor of application/vnd.visionary),http://www.iana.org/assignments/media-types/application/vnd.informix-visionary (OBSOLETED in favor of application/vnd.visionary),
 application/vnd.innopath.wamp.notification,application,vnd.innopath.wamp.notification,http://www.iana.org/assignments/media-types/application/vnd.innopath.wamp.notification,
 application/vnd.insors.igm,application,vnd.insors.igm,http://www.iana.org/assignments/media-types/application/vnd.insors.igm,igm
-application/vnd.intercon.formnet,application,vnd.intercon.formnet,http://www.iana.org/assignments/media-types/application/vnd.intercon.formnet,xpx
+application/vnd.intercon.formnet,application,vnd.intercon.formnet,http://www.iana.org/assignments/media-types/application/vnd.intercon.formnet,xpw xpx
 application/vnd.intergeo,application,vnd.intergeo,http://www.iana.org/assignments/media-types/application/vnd.intergeo,i2g
 application/vnd.intertrust.digibox,application,vnd.intertrust.digibox,http://www.iana.org/assignments/media-types/application/vnd.intertrust.digibox,
 application/vnd.intertrust.nncp,application,vnd.intertrust.nncp,http://www.iana.org/assignments/media-types/application/vnd.intertrust.nncp,
@@ -1138,15 +1139,15 @@ application/vnd.joost.joda-archive,application,vnd.joost.joda-archive,http://www
 application/vnd.jsk.isdn-ngn,application,vnd.jsk.isdn-ngn,http://www.iana.org/assignments/media-types/application/vnd.jsk.isdn-ngn,
 application/vnd.jupiter.jdx+json,application,vnd.jupiter.jdx+json,http://www.iana.org/assignments/media-types/application/vnd.jupiter.jdx+json,
 application/vnd.jupyter,application,vnd.jupyter,http://www.iana.org/assignments/media-types/application/vnd.jupyter,
-application/vnd.kahootz,application,vnd.kahootz,http://www.iana.org/assignments/media-types/application/vnd.kahootz,ktr
+application/vnd.kahootz,application,vnd.kahootz,http://www.iana.org/assignments/media-types/application/vnd.kahootz,ktz ktr
 application/vnd.kde.karbon,application,vnd.kde.karbon,http://www.iana.org/assignments/media-types/application/vnd.kde.karbon,karbon
 application/vnd.kde.kchart,application,vnd.kde.kchart,http://www.iana.org/assignments/media-types/application/vnd.kde.kchart,chrt
 application/vnd.kde.kformula,application,vnd.kde.kformula,http://www.iana.org/assignments/media-types/application/vnd.kde.kformula,kfo
 application/vnd.kde.kivio,application,vnd.kde.kivio,http://www.iana.org/assignments/media-types/application/vnd.kde.kivio,flw
 application/vnd.kde.kontour,application,vnd.kde.kontour,http://www.iana.org/assignments/media-types/application/vnd.kde.kontour,kon
-application/vnd.kde.kpresenter,application,vnd.kde.kpresenter,http://www.iana.org/assignments/media-types/application/vnd.kde.kpresenter,kpt
+application/vnd.kde.kpresenter,application,vnd.kde.kpresenter,http://www.iana.org/assignments/media-types/application/vnd.kde.kpresenter,kpr kpt
 application/vnd.kde.kspread,application,vnd.kde.kspread,http://www.iana.org/assignments/media-types/application/vnd.kde.kspread,ksp
-application/vnd.kde.kword,application,vnd.kde.kword,http://www.iana.org/assignments/media-types/application/vnd.kde.kword,kwt
+application/vnd.kde.kword,application,vnd.kde.kword,http://www.iana.org/assignments/media-types/application/vnd.kde.kword,kwd kwt
 application/vnd.kdl,application,vnd.kdl,http://www.iana.org/assignments/media-types/application/vnd.kdl,
 application/vnd.kenameaapp,application,vnd.kenameaapp,http://www.iana.org/assignments/media-types/application/vnd.kenameaapp,htke
 application/vnd.keyman.kmp+zip,application,vnd.keyman.kmp+zip,http://www.iana.org/assignments/media-types/application/vnd.keyman.kmp+zip,
@@ -1154,7 +1155,7 @@ application/vnd.keyman.kmx,application,vnd.keyman.kmx,http://www.iana.org/assign
 application/vnd.kidspiration,application,vnd.kidspiration,http://www.iana.org/assignments/media-types/application/vnd.kidspiration,kia
 application/vnd.Kinar,application,vnd.Kinar,http://www.iana.org/assignments/media-types/application/vnd.Kinar,
 application/vnd.klypix+zip,application,vnd.klypix+zip,http://www.iana.org/assignments/media-types/application/vnd.klypix+zip,
-application/vnd.koan,application,vnd.koan,http://www.iana.org/assignments/media-types/application/vnd.koan,skm
+application/vnd.koan,application,vnd.koan,http://www.iana.org/assignments/media-types/application/vnd.koan,skp skd skt skm
 application/vnd.kodak-descriptor,application,vnd.kodak-descriptor,http://www.iana.org/assignments/media-types/application/vnd.kodak-descriptor,sse
 application/vnd.krypteon.krpt,application,vnd.krypteon.krpt,http://www.iana.org/assignments/media-types/application/vnd.krypteon.krpt,
 application/vnd.las,application,vnd.las,http://www.iana.org/assignments/media-types/application/vnd.las,
@@ -1233,7 +1234,7 @@ application/vnd.ms-artgalry,application,vnd.ms-artgalry,http://www.iana.org/assi
 application/vnd.ms-asf,application,vnd.ms-asf,http://www.iana.org/assignments/media-types/application/vnd.ms-asf,
 application/vnd.ms-cab-compressed,application,vnd.ms-cab-compressed,http://www.iana.org/assignments/media-types/application/vnd.ms-cab-compressed,cab
 application/vnd.ms-3mfdocument,application,vnd.ms-3mfdocument,http://www.iana.org/assignments/media-types/application/vnd.ms-3mfdocument,
-application/vnd.ms-excel,application,vnd.ms-excel,http://www.iana.org/assignments/media-types/application/vnd.ms-excel,xlw
+application/vnd.ms-excel,application,vnd.ms-excel,http://www.iana.org/assignments/media-types/application/vnd.ms-excel,xls xlm xla xlc xlt xlw
 application/vnd.ms-excel.addin.macroEnabled.12,application,vnd.ms-excel.addin.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-excel.addin.macroEnabled.12,
 application/vnd.ms-excel.sheet.binary.macroEnabled.12,application,vnd.ms-excel.sheet.binary.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-excel.sheet.binary.macroEnabled.12,
 application/vnd.ms-excel.sheet.macroEnabled.12,application,vnd.ms-excel.sheet.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-excel.sheet.macroEnabled.12,
@@ -1245,7 +1246,7 @@ application/vnd.ms-lrm,application,vnd.ms-lrm,http://www.iana.org/assignments/me
 application/vnd.ms-office.activeX+xml,application,vnd.ms-office.activeX+xml,http://www.iana.org/assignments/media-types/application/vnd.ms-office.activeX+xml,
 application/vnd.ms-officetheme,application,vnd.ms-officetheme,http://www.iana.org/assignments/media-types/application/vnd.ms-officetheme,thmx
 application/vnd.ms-playready.initiator+xml,application,vnd.ms-playready.initiator+xml,http://www.iana.org/assignments/media-types/application/vnd.ms-playready.initiator+xml,
-application/vnd.ms-powerpoint,application,vnd.ms-powerpoint,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint,pot
+application/vnd.ms-powerpoint,application,vnd.ms-powerpoint,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint,ppt pps pot
 application/vnd.ms-powerpoint.addin.macroEnabled.12,application,vnd.ms-powerpoint.addin.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint.addin.macroEnabled.12,
 application/vnd.ms-powerpoint.presentation.macroEnabled.12,application,vnd.ms-powerpoint.presentation.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint.presentation.macroEnabled.12,
 application/vnd.ms-powerpoint.slide.macroEnabled.12,application,vnd.ms-powerpoint.slide.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint.slide.macroEnabled.12,
@@ -1253,7 +1254,7 @@ application/vnd.ms-powerpoint.slideshow.macroEnabled.12,application,vnd.ms-power
 application/vnd.ms-powerpoint.template.macroEnabled.12,application,vnd.ms-powerpoint.template.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-powerpoint.template.macroEnabled.12,
 application/vnd.ms-PrintDeviceCapabilities+xml,application,vnd.ms-PrintDeviceCapabilities+xml,http://www.iana.org/assignments/media-types/application/vnd.ms-PrintDeviceCapabilities+xml,
 application/vnd.ms-PrintSchemaTicket+xml,application,vnd.ms-PrintSchemaTicket+xml,http://www.iana.org/assignments/media-types/application/vnd.ms-PrintSchemaTicket+xml,
-application/vnd.ms-project,application,vnd.ms-project,http://www.iana.org/assignments/media-types/application/vnd.ms-project,mpt
+application/vnd.ms-project,application,vnd.ms-project,http://www.iana.org/assignments/media-types/application/vnd.ms-project,mpp mpt
 application/vnd.ms-tnef,application,vnd.ms-tnef,http://www.iana.org/assignments/media-types/application/vnd.ms-tnef,
 application/vnd.ms-windows.devicepairing,application,vnd.ms-windows.devicepairing,http://www.iana.org/assignments/media-types/application/vnd.ms-windows.devicepairing,
 application/vnd.ms-windows.nwprinting.oob,application,vnd.ms-windows.nwprinting.oob,http://www.iana.org/assignments/media-types/application/vnd.ms-windows.nwprinting.oob,
@@ -1265,7 +1266,7 @@ application/vnd.ms-wmdrm.meter-chlg-req,application,vnd.ms-wmdrm.meter-chlg-req,
 application/vnd.ms-wmdrm.meter-resp,application,vnd.ms-wmdrm.meter-resp,http://www.iana.org/assignments/media-types/application/vnd.ms-wmdrm.meter-resp,
 application/vnd.ms-word.document.macroEnabled.12,application,vnd.ms-word.document.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-word.document.macroEnabled.12,
 application/vnd.ms-word.template.macroEnabled.12,application,vnd.ms-word.template.macroEnabled.12,http://www.iana.org/assignments/media-types/application/vnd.ms-word.template.macroEnabled.12,
-application/vnd.ms-works,application,vnd.ms-works,http://www.iana.org/assignments/media-types/application/vnd.ms-works,wdb
+application/vnd.ms-works,application,vnd.ms-works,http://www.iana.org/assignments/media-types/application/vnd.ms-works,wps wks wcm wdb
 application/vnd.ms-wpl,application,vnd.ms-wpl,http://www.iana.org/assignments/media-types/application/vnd.ms-wpl,wpl
 application/vnd.ms-xpsdocument,application,vnd.ms-xpsdocument,http://www.iana.org/assignments/media-types/application/vnd.ms-xpsdocument,xps
 application/vnd.msa-disk-image,application,vnd.msa-disk-image,http://www.iana.org/assignments/media-types/application/vnd.msa-disk-image,
@@ -1297,7 +1298,7 @@ application/vnd.nila.protobuf-bundle+zip,application,vnd.nila.protobuf-bundle+zi
 application/vnd.nimn,application,vnd.nimn,http://www.iana.org/assignments/media-types/application/vnd.nimn,
 application/vnd.nintendo.snes.rom,application,vnd.nintendo.snes.rom,http://www.iana.org/assignments/media-types/application/vnd.nintendo.snes.rom,
 application/vnd.nintendo.nitro.rom,application,vnd.nintendo.nitro.rom,http://www.iana.org/assignments/media-types/application/vnd.nintendo.nitro.rom,
-application/vnd.nitf,application,vnd.nitf,http://www.iana.org/assignments/media-types/application/vnd.nitf,nitf
+application/vnd.nitf,application,vnd.nitf,http://www.iana.org/assignments/media-types/application/vnd.nitf,ntf nitf
 application/vnd.nnu.profile+json,application,vnd.nnu.profile+json,http://www.iana.org/assignments/media-types/application/vnd.nnu.profile+json,
 application/vnd.noblenet-directory,application,vnd.noblenet-directory,http://www.iana.org/assignments/media-types/application/vnd.noblenet-directory,nnd
 application/vnd.noblenet-sealer,application,vnd.noblenet-sealer,http://www.iana.org/assignments/media-types/application/vnd.noblenet-sealer,nns
@@ -1508,7 +1509,7 @@ application/vnd.osgi.subsystem,application,vnd.osgi.subsystem,http://www.iana.or
 application/vnd.otps.ct-kip+xml,application,vnd.otps.ct-kip+xml,http://www.iana.org/assignments/media-types/application/vnd.otps.ct-kip+xml,
 application/vnd.oxli.countgraph,application,vnd.oxli.countgraph,http://www.iana.org/assignments/media-types/application/vnd.oxli.countgraph,
 application/vnd.pagerduty+json,application,vnd.pagerduty+json,http://www.iana.org/assignments/media-types/application/vnd.pagerduty+json,
-application/vnd.palm,application,vnd.palm,http://www.iana.org/assignments/media-types/application/vnd.palm,oprc
+application/vnd.palm,application,vnd.palm,http://www.iana.org/assignments/media-types/application/vnd.palm,pdb pqa oprc
 application/vnd.panoply,application,vnd.panoply,http://www.iana.org/assignments/media-types/application/vnd.panoply,
 application/vnd.paos.xml,application,vnd.paos.xml,http://www.iana.org/assignments/media-types/application/vnd.paos.xml,
 application/vnd.pasti-stx-disk-image,application,vnd.pasti-stx-disk-image,http://www.iana.org/assignments/media-types/application/vnd.pasti-stx-disk-image,
@@ -1629,10 +1630,10 @@ application/vnd.snesdev-page-table,application,vnd.snesdev-page-table,http://www
 application/vnd.softpres-ipf-disk-image,application,vnd.softpres-ipf-disk-image,http://www.iana.org/assignments/media-types/application/vnd.softpres-ipf-disk-image,
 application/vnd.software602.filler.form+xml,application,vnd.software602.filler.form+xml,http://www.iana.org/assignments/media-types/application/vnd.software602.filler.form+xml,
 application/vnd.software602.filler.form-xml-zip,application,vnd.software602.filler.form-xml-zip,http://www.iana.org/assignments/media-types/application/vnd.software602.filler.form-xml-zip,
-application/vnd.solent.sdkm+xml,application,vnd.solent.sdkm+xml,http://www.iana.org/assignments/media-types/application/vnd.solent.sdkm+xml,sdkd
+application/vnd.solent.sdkm+xml,application,vnd.solent.sdkm+xml,http://www.iana.org/assignments/media-types/application/vnd.solent.sdkm+xml,sdkm sdkd
 application/vnd.spotfire.dxp,application,vnd.spotfire.dxp,http://www.iana.org/assignments/media-types/application/vnd.spotfire.dxp,dxp
 application/vnd.spotfire.sfs,application,vnd.spotfire.sfs,http://www.iana.org/assignments/media-types/application/vnd.spotfire.sfs,sfs
-application/vnd.sqlite3,application,vnd.sqlite3,http://www.iana.org/assignments/media-types/application/vnd.sqlite3,sqlite3
+application/vnd.sqlite3,application,vnd.sqlite3,http://www.iana.org/assignments/media-types/application/vnd.sqlite3,sqlite sqlite3
 application/vnd.sri,application,vnd.sri,http://www.iana.org/assignments/media-types/application/vnd.sri,
 application/vnd.sss-cod,application,vnd.sss-cod,http://www.iana.org/assignments/media-types/application/vnd.sss-cod,
 application/vnd.sss-dtf,application,vnd.sss-dtf,http://www.iana.org/assignments/media-types/application/vnd.sss-dtf,
@@ -1643,7 +1644,7 @@ application/vnd.street-stream,application,vnd.street-stream,http://www.iana.org/
 application/vnd.sun.wadl+xml,application,vnd.sun.wadl+xml,http://www.iana.org/assignments/media-types/application/vnd.sun.wadl+xml,
 application/vnd.supercard-pro-disk-image,application,vnd.supercard-pro-disk-image,http://www.iana.org/assignments/media-types/application/vnd.supercard-pro-disk-image,
 application/vnd.superfile.super,application,vnd.superfile.super,http://www.iana.org/assignments/media-types/application/vnd.superfile.super,
-application/vnd.sus-calendar,application,vnd.sus-calendar,http://www.iana.org/assignments/media-types/application/vnd.sus-calendar,susp
+application/vnd.sus-calendar,application,vnd.sus-calendar,http://www.iana.org/assignments/media-types/application/vnd.sus-calendar,sus susp
 application/vnd.svd,application,vnd.svd,http://www.iana.org/assignments/media-types/application/vnd.svd,svd
 application/vnd.svr.receipt+json,application,vnd.svr.receipt+json,http://www.iana.org/assignments/media-types/application/vnd.svr.receipt+json,
 application/vnd.swiftview-ics,application,vnd.swiftview-ics,http://www.iana.org/assignments/media-types/application/vnd.swiftview-ics,
@@ -1662,7 +1663,7 @@ application/vnd.syncml+xml,application,vnd.syncml+xml,http://www.iana.org/assign
 application/vnd.tablafocus.notation,application,vnd.tablafocus.notation,http://www.iana.org/assignments/media-types/application/vnd.tablafocus.notation,
 application/vnd.tableschema+json,application,vnd.tableschema+json,http://www.iana.org/assignments/media-types/application/vnd.tableschema+json,
 application/vnd.tao.intent-module-archive,application,vnd.tao.intent-module-archive,http://www.iana.org/assignments/media-types/application/vnd.tao.intent-module-archive,tao
-application/vnd.tcpdump.pcap,application,vnd.tcpdump.pcap,http://www.iana.org/assignments/media-types/application/vnd.tcpdump.pcap,dmp
+application/vnd.tcpdump.pcap,application,vnd.tcpdump.pcap,http://www.iana.org/assignments/media-types/application/vnd.tcpdump.pcap,pcap cap dmp
 application/vnd.think-cell.ppttc+json,application,vnd.think-cell.ppttc+json,http://www.iana.org/assignments/media-types/application/vnd.think-cell.ppttc+json,
 application/vnd.tml,application,vnd.tml,http://www.iana.org/assignments/media-types/application/vnd.tml,
 application/vnd.tmd.mediaflex.api+xml,application,vnd.tmd.mediaflex.api+xml,http://www.iana.org/assignments/media-types/application/vnd.tmd.mediaflex.api+xml,
@@ -1673,7 +1674,7 @@ application/vnd.triscape.mxs,application,vnd.triscape.mxs,http://www.iana.org/as
 application/vnd.trueapp,application,vnd.trueapp,http://www.iana.org/assignments/media-types/application/vnd.trueapp,tra
 application/vnd.truedoc,application,vnd.truedoc,http://www.iana.org/assignments/media-types/application/vnd.truedoc,
 application/vnd.ubisoft.webplayer,application,vnd.ubisoft.webplayer,http://www.iana.org/assignments/media-types/application/vnd.ubisoft.webplayer,
-application/vnd.ufdl,application,vnd.ufdl,http://www.iana.org/assignments/media-types/application/vnd.ufdl,ufdl
+application/vnd.ufdl,application,vnd.ufdl,http://www.iana.org/assignments/media-types/application/vnd.ufdl,ufd ufdl
 application/vnd.uic.dosipas.v1,application,vnd.uic.dosipas.v1,http://www.iana.org/assignments/media-types/application/vnd.uic.dosipas.v1,
 application/vnd.uic.dosipas.v2,application,vnd.uic.dosipas.v2,http://www.iana.org/assignments/media-types/application/vnd.uic.dosipas.v2,
 application/vnd.uic.osdm+json,application,vnd.uic.osdm+json,http://www.iana.org/assignments/media-types/application/vnd.uic.osdm+json,
@@ -1712,7 +1713,7 @@ application/vnd.veryant.thin,application,vnd.veryant.thin,http://www.iana.org/as
 application/vnd.ves.encrypted,application,vnd.ves.encrypted,http://www.iana.org/assignments/media-types/application/vnd.ves.encrypted,
 application/vnd.vidsoft.vidconference,application,vnd.vidsoft.vidconference,http://www.iana.org/assignments/media-types/application/vnd.vidsoft.vidconference,
 application/vnd.vimina.vma,application,vnd.vimina.vma,http://www.iana.org/assignments/media-types/application/vnd.vimina.vma,
-application/vnd.visio,application,vnd.visio,http://www.iana.org/assignments/media-types/application/vnd.visio,vsw
+application/vnd.visio,application,vnd.visio,http://www.iana.org/assignments/media-types/application/vnd.visio,vsd vst vss vsw
 application/vnd.visionary,application,vnd.visionary,http://www.iana.org/assignments/media-types/application/vnd.visionary,vis
 application/vnd.vividence.scriptfile,application,vnd.vividence.scriptfile,http://www.iana.org/assignments/media-types/application/vnd.vividence.scriptfile,
 application/vnd.vocalshaper.vsp4,application,vnd.vocalshaper.vsp4,http://www.iana.org/assignments/media-types/application/vnd.vocalshaper.vsp4,
@@ -1774,7 +1775,7 @@ application/vnd.youtube.yt,application,vnd.youtube.yt (OBSOLETED in favor of vid
 application/vnd.zoho-document.writer,application,vnd.zoho-document.writer,http://www.iana.org/assignments/media-types/application/vnd.zoho-document.writer,
 application/vnd.zoho-presentation.show,application,vnd.zoho-presentation.show,http://www.iana.org/assignments/media-types/application/vnd.zoho-presentation.show,
 application/vnd.zoho.spreadsheetml.sheet,application,vnd.zoho.spreadsheetml.sheet,http://www.iana.org/assignments/media-types/application/vnd.zoho.spreadsheetml.sheet,
-application/vnd.zul,application,vnd.zul,http://www.iana.org/assignments/media-types/application/vnd.zul,zirz
+application/vnd.zul,application,vnd.zul,http://www.iana.org/assignments/media-types/application/vnd.zul,zir zirz
 application/vnd.zzazz.deck+xml,application,vnd.zzazz.deck+xml,http://www.iana.org/assignments/media-types/application/vnd.zzazz.deck+xml,zaz
 application/voicexml+xml,application,voicexml+xml,http://www.iana.org/assignments/media-types/application/voicexml+xml,vxml
 application/voucher-cms+json,application,voucher-cms+json,http://www.iana.org/assignments/media-types/application/voucher-cms+json,
@@ -1796,7 +1797,7 @@ application/wsdl+xml,application,wsdl+xml,http://www.iana.org/assignments/media-
 application/wspolicy+xml,application,wspolicy+xml,http://www.iana.org/assignments/media-types/application/wspolicy+xml,wspolicy
 application/x-pki-message,application,x-pki-message,http://www.iana.org/assignments/media-types/application/x-pki-message,
 application/x-www-form-urlencoded,application,x-www-form-urlencoded,http://www.iana.org/assignments/media-types/application/x-www-form-urlencoded,
-application/x-x509-ca-cert,application,x-x509-ca-cert,http://www.iana.org/assignments/media-types/application/x-x509-ca-cert,crt
+application/x-x509-ca-cert,application,x-x509-ca-cert,http://www.iana.org/assignments/media-types/application/x-x509-ca-cert,der crt
 application/x-x509-ca-ra-cert,application,x-x509-ca-ra-cert,http://www.iana.org/assignments/media-types/application/x-x509-ca-ra-cert,
 application/x-x509-next-ca-cert,application,x-x509-next-ca-cert,http://www.iana.org/assignments/media-types/application/x-x509-next-ca-cert,
 application/x400-bp,application,x400-bp,http://www.iana.org/assignments/media-types/application/x400-bp,
@@ -1811,16 +1812,16 @@ application/xcon-conference-info-diff+xml,application,xcon-conference-info-diff+
 application/xcon-conference-info+xml,application,xcon-conference-info+xml,http://www.iana.org/assignments/media-types/application/xcon-conference-info+xml,
 application/xenc+xml,application,xenc+xml,http://www.iana.org/assignments/media-types/application/xenc+xml,xenc
 application/xfdf,application,xfdf,http://www.iana.org/assignments/media-types/application/xfdf,
-application/xhtml+xml,application,xhtml+xml,http://www.iana.org/assignments/media-types/application/xhtml+xml,xht
+application/xhtml+xml,application,xhtml+xml,http://www.iana.org/assignments/media-types/application/xhtml+xml,xhtml xht
 application/xliff+xml,application,xliff+xml,http://www.iana.org/assignments/media-types/application/xliff+xml,
-application/xml,application,xml,http://www.iana.org/assignments/media-types/application/xml,xsl
+application/xml,application,xml,http://www.iana.org/assignments/media-types/application/xml,xml xsl
 application/xml-dtd,application,xml-dtd,http://www.iana.org/assignments/media-types/application/xml-dtd,dtd
 application/xml-external-parsed-entity,application,xml-external-parsed-entity,http://www.iana.org/assignments/media-types/application/xml-external-parsed-entity,
 application/xml-patch+xml,application,xml-patch+xml,http://www.iana.org/assignments/media-types/application/xml-patch+xml,
 application/xmpp+xml,application,xmpp+xml,http://www.iana.org/assignments/media-types/application/xmpp+xml,
 application/xop+xml,application,xop+xml,http://www.iana.org/assignments/media-types/application/xop+xml,xop
 application/xslt+xml,application,xslt+xml,http://www.iana.org/assignments/media-types/application/xslt+xml,xslt
-application/xv+xml,application,xv+xml,http://www.iana.org/assignments/media-types/application/xv+xml,xvm
+application/xv+xml,application,xv+xml,http://www.iana.org/assignments/media-types/application/xv+xml,mxml xhvml xvml xvm
 application/yaml,application,yaml,http://www.iana.org/assignments/media-types/application/yaml,
 application/yang,application,yang,http://www.iana.org/assignments/media-types/application/yang,yang
 application/yang-data+cbor,application,yang-data+cbor,http://www.iana.org/assignments/media-types/application/yang-data+cbor,
@@ -1847,7 +1848,7 @@ audio/asc,audio,asc,http://www.iana.org/assignments/media-types/audio/asc,
 audio/ATRAC-ADVANCED-LOSSLESS,audio,ATRAC-ADVANCED-LOSSLESS,http://www.iana.org/assignments/media-types/audio/ATRAC-ADVANCED-LOSSLESS,
 audio/ATRAC-X,audio,ATRAC-X,http://www.iana.org/assignments/media-types/audio/ATRAC-X,
 audio/ATRAC3,audio,ATRAC3,http://www.iana.org/assignments/media-types/audio/ATRAC3,
-audio/basic,audio,basic,http://www.iana.org/assignments/media-types/audio/basic,snd
+audio/basic,audio,basic,http://www.iana.org/assignments/media-types/audio/basic,au snd
 audio/BV16,audio,BV16,http://www.iana.org/assignments/media-types/audio/BV16,
 audio/BV32,audio,BV32,http://www.iana.org/assignments/media-types/audio/BV32,
 audio/clearmode,audio,clearmode,http://www.iana.org/assignments/media-types/audio/clearmode,
@@ -1913,12 +1914,12 @@ audio/mhas,audio,mhas,http://www.iana.org/assignments/media-types/audio/mhas,
 audio/midi-clip,audio,midi-clip,http://www.iana.org/assignments/media-types/audio/midi-clip,
 audio/mobile-xmf,audio,mobile-xmf,http://www.iana.org/assignments/media-types/audio/mobile-xmf,
 audio/MPA,audio,MPA,http://www.iana.org/assignments/media-types/audio/MPA,
-audio/mp4,audio,mp4,http://www.iana.org/assignments/media-types/audio/mp4,mp4a
+audio/mp4,audio,mp4,http://www.iana.org/assignments/media-types/audio/mp4,m4a mp4a
 audio/MP4A-LATM,audio,MP4A-LATM,http://www.iana.org/assignments/media-types/audio/MP4A-LATM,
 audio/mpa-robust,audio,mpa-robust,http://www.iana.org/assignments/media-types/audio/mpa-robust,
-audio/mpeg,audio,mpeg,http://www.iana.org/assignments/media-types/audio/mpeg,m3a
+audio/mpeg,audio,mpeg,http://www.iana.org/assignments/media-types/audio/mpeg,mpga mp2 mp2a mp3 m2a m3a
 audio/mpeg4-generic,audio,mpeg4-generic,http://www.iana.org/assignments/media-types/audio/mpeg4-generic,
-audio/ogg,audio,ogg,http://www.iana.org/assignments/media-types/audio/ogg,opus
+audio/ogg,audio,ogg,http://www.iana.org/assignments/media-types/audio/ogg,oga ogg spx opus
 audio/opus,audio,opus,http://www.iana.org/assignments/media-types/audio/opus,
 audio/parityfec,audio,parityfec,http://www.iana.org/assignments/media-types/audio/parityfec,
 audio/PCMA,audio,PCMA,http://www.iana.org/assignments/media-types/audio/PCMA,
@@ -1964,7 +1965,7 @@ audio/vnd.cisco.nse,audio,vnd.cisco.nse,http://www.iana.org/assignments/media-ty
 audio/vnd.cmles.radio-events,audio,vnd.cmles.radio-events,http://www.iana.org/assignments/media-types/audio/vnd.cmles.radio-events,
 audio/vnd.cns.anp1,audio,vnd.cns.anp1,http://www.iana.org/assignments/media-types/audio/vnd.cns.anp1,
 audio/vnd.cns.inf1,audio,vnd.cns.inf1,http://www.iana.org/assignments/media-types/audio/vnd.cns.inf1,
-audio/vnd.dece.audio,audio,vnd.dece.audio,http://www.iana.org/assignments/media-types/audio/vnd.dece.audio,uvva
+audio/vnd.dece.audio,audio,vnd.dece.audio,http://www.iana.org/assignments/media-types/audio/vnd.dece.audio,uva uvva
 audio/vnd.digital-winds,audio,vnd.digital-winds,http://www.iana.org/assignments/media-types/audio/vnd.digital-winds,eol
 audio/vnd.dlna.adts,audio,vnd.dlna.adts,http://www.iana.org/assignments/media-types/audio/vnd.dlna.adts,
 audio/vnd.dolby.heaac.1,audio,vnd.dolby.heaac.1,http://www.iana.org/assignments/media-types/audio/vnd.dolby.heaac.1,
@@ -2034,7 +2035,7 @@ image/jaii,image,jaii,http://www.iana.org/assignments/media-types/image/jaii,
 image/jais,image,jais,http://www.iana.org/assignments/media-types/image/jais,
 image/jls,image,jls,http://www.iana.org/assignments/media-types/image/jls,
 image/jp2,image,jp2,http://www.iana.org/assignments/media-types/image/jp2,
-image/jpeg,image,jpeg,http://www.iana.org/assignments/media-types/image/jpeg,jpe
+image/jpeg,image,jpeg,http://www.iana.org/assignments/media-types/image/jpeg,jpeg jpg jpe
 image/jph,image,jph,http://www.iana.org/assignments/media-types/image/jph,
 image/jphc,image,jphc,http://www.iana.org/assignments/media-types/image/jphc,
 image/jpm,image,jpm,http://www.iana.org/assignments/media-types/image/jpm,
@@ -2055,17 +2056,17 @@ image/prs.aimg,image,prs.aimg,http://www.iana.org/assignments/media-types/image/
 image/prs.btif,image,prs.btif,http://www.iana.org/assignments/media-types/image/prs.btif,btif
 image/prs.pti,image,prs.pti,http://www.iana.org/assignments/media-types/image/prs.pti,
 image/pwg-raster,image,pwg-raster,http://www.iana.org/assignments/media-types/image/pwg-raster,
-image/svg+xml,image,svg+xml,http://www.iana.org/assignments/media-types/image/svg+xml,svgz
+image/svg+xml,image,svg+xml,http://www.iana.org/assignments/media-types/image/svg+xml,svg svgz
 image/t38,image,t38,http://www.iana.org/assignments/media-types/image/t38,
-image/tiff,image,tiff,http://www.iana.org/assignments/media-types/image/tiff,tif
+image/tiff,image,tiff,http://www.iana.org/assignments/media-types/image/tiff,tiff tif
 image/tiff-fx,image,tiff-fx,http://www.iana.org/assignments/media-types/image/tiff-fx,
 image/vnd.adobe.photoshop,image,vnd.adobe.photoshop,http://www.iana.org/assignments/media-types/image/vnd.adobe.photoshop,psd
 image/vnd.airzip.accelerator.azv,image,vnd.airzip.accelerator.azv,http://www.iana.org/assignments/media-types/image/vnd.airzip.accelerator.azv,
 image/vnd.blockfact.facti,image,vnd.blockfact.facti,http://www.iana.org/assignments/media-types/image/vnd.blockfact.facti,
 image/vnd.clip,image,vnd.clip,http://www.iana.org/assignments/media-types/image/vnd.clip,
 image/vnd.cns.inf2,image,vnd.cns.inf2,http://www.iana.org/assignments/media-types/image/vnd.cns.inf2,
-image/vnd.dece.graphic,image,vnd.dece.graphic,http://www.iana.org/assignments/media-types/image/vnd.dece.graphic,uvvg
-image/vnd.djvu,image,vnd.djvu,http://www.iana.org/assignments/media-types/image/vnd.djvu,djv
+image/vnd.dece.graphic,image,vnd.dece.graphic,http://www.iana.org/assignments/media-types/image/vnd.dece.graphic,uvi uvvi uvg uvvg
+image/vnd.djvu,image,vnd.djvu,http://www.iana.org/assignments/media-types/image/vnd.djvu,djvu djv
 image/vnd.dwg,image,vnd.dwg,http://www.iana.org/assignments/media-types/image/vnd.dwg,dwg
 image/vnd.dxf,image,vnd.dxf,http://www.iana.org/assignments/media-types/image/vnd.dxf,dxf
 image/vnd.dvb.subtitle,image,vnd.dvb.subtitle,http://www.iana.org/assignments/media-types/image/vnd.dvb.subtitle,sub
@@ -2118,7 +2119,7 @@ message/ohttp-chunked-res,message,ohttp-chunked-res,http://www.iana.org/assignme
 message/ohttp-req,message,ohttp-req,http://www.iana.org/assignments/media-types/message/ohttp-req,
 message/ohttp-res,message,ohttp-res,http://www.iana.org/assignments/media-types/message/ohttp-res,
 message/partial,message,partial,http://www.iana.org/assignments/media-types/message/partial,
-message/rfc822,message,rfc822,http://www.iana.org/assignments/media-types/message/rfc822,mime
+message/rfc822,message,rfc822,http://www.iana.org/assignments/media-types/message/rfc822,eml mime
 message/s-http,message,s-http (OBSOLETE),http://www.iana.org/assignments/media-types/message/s-http (OBSOLETE),
 message/sip,message,sip,http://www.iana.org/assignments/media-types/message/sip,
 message/sipfrag,message,sipfrag,http://www.iana.org/assignments/media-types/message/sipfrag,
@@ -2131,8 +2132,8 @@ model/example,model,example,http://www.iana.org/assignments/media-types/model/ex
 model/gltf-binary,model,gltf-binary,http://www.iana.org/assignments/media-types/model/gltf-binary,
 model/gltf+json,model,gltf+json,http://www.iana.org/assignments/media-types/model/gltf+json,
 model/JT,model,JT,http://www.iana.org/assignments/media-types/model/JT,
-model/iges,model,iges,http://www.iana.org/assignments/media-types/model/iges,iges
-model/mesh,model,mesh,http://www.iana.org/assignments/media-types/model/mesh,silo
+model/iges,model,iges,http://www.iana.org/assignments/media-types/model/iges,igs iges
+model/mesh,model,mesh,http://www.iana.org/assignments/media-types/model/mesh,msh mesh silo
 model/mtl,model,mtl,http://www.iana.org/assignments/media-types/model/mtl,
 model/obj,model,obj,http://www.iana.org/assignments/media-types/model/obj,
 model/prc,model,prc,http://www.iana.org/assignments/media-types/model/prc,
@@ -2167,10 +2168,10 @@ model/vnd.usda,model,vnd.usda,http://www.iana.org/assignments/media-types/model/
 model/vnd.usdz+zip,model,vnd.usdz+zip,http://www.iana.org/assignments/media-types/model/vnd.usdz+zip,
 model/vnd.valve.source.compiled-map,model,vnd.valve.source.compiled-map,http://www.iana.org/assignments/media-types/model/vnd.valve.source.compiled-map,
 model/vnd.vtu,model,vnd.vtu,http://www.iana.org/assignments/media-types/model/vnd.vtu,vtu
-model/vrml,model,vrml,http://www.iana.org/assignments/media-types/model/vrml,vrml
+model/vrml,model,vrml,http://www.iana.org/assignments/media-types/model/vrml,wrl vrml
 model/x3d-vrml,model,x3d-vrml,http://www.iana.org/assignments/media-types/model/x3d-vrml,
 model/x3d+fastinfoset,model,x3d+fastinfoset,http://www.iana.org/assignments/media-types/model/x3d+fastinfoset,
-model/x3d+xml,model,x3d+xml,http://www.iana.org/assignments/media-types/model/x3d+xml,x3dz
+model/x3d+xml,model,x3d+xml,http://www.iana.org/assignments/media-types/model/x3d+xml,x3d x3dz
 multipart/alternative,multipart,alternative,http://www.iana.org/assignments/media-types/multipart/alternative,
 multipart/appledouble,multipart,appledouble,http://www.iana.org/assignments/media-types/multipart/appledouble,
 multipart/byteranges,multipart,byteranges,http://www.iana.org/assignments/media-types/multipart/byteranges,
@@ -2190,7 +2191,7 @@ multipart/voice-message,multipart,voice-message,http://www.iana.org/assignments/
 multipart/x-mixed-replace,multipart,x-mixed-replace,http://www.iana.org/assignments/media-types/multipart/x-mixed-replace,
 text/1d-interleaved-parityfec,text,1d-interleaved-parityfec,http://www.iana.org/assignments/media-types/text/1d-interleaved-parityfec,
 text/cache-manifest,text,cache-manifest,http://www.iana.org/assignments/media-types/text/cache-manifest,appcache
-text/calendar,text,calendar,http://www.iana.org/assignments/media-types/text/calendar,ifb
+text/calendar,text,calendar,http://www.iana.org/assignments/media-types/text/calendar,ics ifb
 text/cql,text,cql,http://www.iana.org/assignments/media-types/text/cql,
 text/cql-expression,text,cql-expression,http://www.iana.org/assignments/media-types/text/cql-expression,
 text/cql-identifier,text,cql-identifier,http://www.iana.org/assignments/media-types/text/cql-identifier,
@@ -2209,8 +2210,8 @@ text/fwdred,text,fwdred,http://www.iana.org/assignments/media-types/text/fwdred,
 text/gff3,text,gff3,http://www.iana.org/assignments/media-types/text/gff3,
 text/grammar-ref-list,text,grammar-ref-list,http://www.iana.org/assignments/media-types/text/grammar-ref-list,
 text/hl7v2,text,hl7v2,http://www.iana.org/assignments/media-types/text/hl7v2,
-text/html,text,html,http://www.iana.org/assignments/media-types/text/html,htm
-text/javascript,text,javascript,http://www.iana.org/assignments/media-types/text/javascript,mjs
+text/html,text,html,http://www.iana.org/assignments/media-types/text/html,html htm
+text/javascript,text,javascript,http://www.iana.org/assignments/media-types/text/javascript,js mjs
 text/jcr-cnd,text,jcr-cnd,http://www.iana.org/assignments/media-types/text/jcr-cnd,
 text/markdown,text,markdown,http://www.iana.org/assignments/media-types/text/markdown,
 text/mizar,text,mizar,http://www.iana.org/assignments/media-types/text/mizar,
@@ -2218,7 +2219,7 @@ text/n3,text,n3,http://www.iana.org/assignments/media-types/text/n3,n3
 text/org,text,org,http://www.iana.org/assignments/media-types/text/org,
 text/parameters,text,parameters,http://www.iana.org/assignments/media-types/text/parameters,
 text/parityfec,text,parityfec,http://www.iana.org/assignments/media-types/text/parityfec,
-text/plain,text,plain,http://www.iana.org/assignments/media-types/text/plain,in
+text/plain,text,plain,http://www.iana.org/assignments/media-types/text/plain,txt text conf def list log in
 text/provenance-notation,text,provenance-notation,http://www.iana.org/assignments/media-types/text/provenance-notation,
 text/prs.fallenstein.rst,text,prs.fallenstein.rst,http://www.iana.org/assignments/media-types/text/prs.fallenstein.rst,
 text/prs.lines.tag,text,prs.lines.tag,http://www.iana.org/assignments/media-types/text/prs.lines.tag,dsc
@@ -2242,10 +2243,10 @@ text/spdx,text,spdx,http://www.iana.org/assignments/media-types/text/spdx,
 text/strings,text,strings,http://www.iana.org/assignments/media-types/text/strings,
 text/t140,text,t140,http://www.iana.org/assignments/media-types/text/t140,
 text/tab-separated-values,text,tab-separated-values,http://www.iana.org/assignments/media-types/text/tab-separated-values,tsv
-text/troff,text,troff,http://www.iana.org/assignments/media-types/text/troff,ms
+text/troff,text,troff,http://www.iana.org/assignments/media-types/text/troff,t tr roff man me ms
 text/turtle,text,turtle,http://www.iana.org/assignments/media-types/text/turtle,ttl
 text/ulpfec,text,ulpfec,http://www.iana.org/assignments/media-types/text/ulpfec,
-text/uri-list,text,uri-list,http://www.iana.org/assignments/media-types/text/uri-list,urls
+text/uri-list,text,uri-list,http://www.iana.org/assignments/media-types/text/uri-list,uri uris urls
 text/vcard,text,vcard,http://www.iana.org/assignments/media-types/text/vcard,vcard
 text/vnd.a,text,vnd.a,http://www.iana.org/assignments/media-types/text/vnd.a,
 text/vnd.abc,text,vnd.abc,http://www.iana.org/assignments/media-types/text/vnd.abc,
@@ -2329,21 +2330,21 @@ video/jxsv,video,jxsv,http://www.iana.org/assignments/media-types/video/jxsv,
 video/lottie+json,video,lottie+json,http://www.iana.org/assignments/media-types/video/lottie+json,
 video/matroska,video,matroska,http://www.iana.org/assignments/media-types/video/matroska,
 video/matroska-3d,video,matroska-3d,http://www.iana.org/assignments/media-types/video/matroska-3d,
-video/mj2,video,mj2,http://www.iana.org/assignments/media-types/video/mj2,mjp2
+video/mj2,video,mj2,http://www.iana.org/assignments/media-types/video/mj2,mj2 mjp2
 video/MP1S,video,MP1S,http://www.iana.org/assignments/media-types/video/MP1S,
 video/MP2P,video,MP2P,http://www.iana.org/assignments/media-types/video/MP2P,
 video/MP2T,video,MP2T,http://www.iana.org/assignments/media-types/video/MP2T,
-video/mp4,video,mp4,http://www.iana.org/assignments/media-types/video/mp4,mpg4
+video/mp4,video,mp4,http://www.iana.org/assignments/media-types/video/mp4,mp4 mp4v mpg4
 video/MP4V-ES,video,MP4V-ES,http://www.iana.org/assignments/media-types/video/MP4V-ES,
 video/MPV,video,MPV,http://www.iana.org/assignments/media-types/video/MPV,
-video/mpeg,video,mpeg,http://www.iana.org/assignments/media-types/video/mpeg,m2v
+video/mpeg,video,mpeg,http://www.iana.org/assignments/media-types/video/mpeg,mpeg mpg mpe m1v m2v
 video/mpeg4-generic,video,mpeg4-generic,http://www.iana.org/assignments/media-types/video/mpeg4-generic,
 video/nv,video,nv,http://www.iana.org/assignments/media-types/video/nv,
 video/ogg,video,ogg,http://www.iana.org/assignments/media-types/video/ogg,ogv
 video/parityfec,video,parityfec,http://www.iana.org/assignments/media-types/video/parityfec,
 video/pointer,video,pointer,http://www.iana.org/assignments/media-types/video/pointer,
 video/prs.avid,video,prs.avid,http://www.iana.org/assignments/media-types/video/prs.avid,
-video/quicktime,video,quicktime,http://www.iana.org/assignments/media-types/video/quicktime,mov
+video/quicktime,video,quicktime,http://www.iana.org/assignments/media-types/video/quicktime,qt mov
 video/raptorfec,video,raptorfec,http://www.iana.org/assignments/media-types/video/raptorfec,
 video/raw,video,raw,http://www.iana.org/assignments/media-types/video/raw,
 video/rtp-enc-aescm128,video,rtp-enc-aescm128,http://www.iana.org/assignments/media-types/video/rtp-enc-aescm128,
@@ -2357,12 +2358,12 @@ video/vc1,video,vc1,http://www.iana.org/assignments/media-types/video/vc1,
 video/vc2,video,vc2,http://www.iana.org/assignments/media-types/video/vc2,
 video/vnd.blockfact.factv,video,vnd.blockfact.factv,http://www.iana.org/assignments/media-types/video/vnd.blockfact.factv,
 video/vnd.CCTV,video,vnd.CCTV,http://www.iana.org/assignments/media-types/video/vnd.CCTV,
-video/vnd.dece.hd,video,vnd.dece.hd,http://www.iana.org/assignments/media-types/video/vnd.dece.hd,uvvh
-video/vnd.dece.mobile,video,vnd.dece.mobile,http://www.iana.org/assignments/media-types/video/vnd.dece.mobile,uvvm
+video/vnd.dece.hd,video,vnd.dece.hd,http://www.iana.org/assignments/media-types/video/vnd.dece.hd,uvh uvvh
+video/vnd.dece.mobile,video,vnd.dece.mobile,http://www.iana.org/assignments/media-types/video/vnd.dece.mobile,uvm uvvm
 video/vnd.dece.mp4,video,vnd.dece.mp4,http://www.iana.org/assignments/media-types/video/vnd.dece.mp4,
-video/vnd.dece.pd,video,vnd.dece.pd,http://www.iana.org/assignments/media-types/video/vnd.dece.pd,uvvp
-video/vnd.dece.sd,video,vnd.dece.sd,http://www.iana.org/assignments/media-types/video/vnd.dece.sd,uvvs
-video/vnd.dece.video,video,vnd.dece.video,http://www.iana.org/assignments/media-types/video/vnd.dece.video,uvvv
+video/vnd.dece.pd,video,vnd.dece.pd,http://www.iana.org/assignments/media-types/video/vnd.dece.pd,uvp uvvp
+video/vnd.dece.sd,video,vnd.dece.sd,http://www.iana.org/assignments/media-types/video/vnd.dece.sd,uvs uvvs
+video/vnd.dece.video,video,vnd.dece.video,http://www.iana.org/assignments/media-types/video/vnd.dece.video,uvv uvvv
 video/vnd.directv.mpeg,video,vnd.directv.mpeg,http://www.iana.org/assignments/media-types/video/vnd.directv.mpeg,
 video/vnd.directv.mpeg-tts,video,vnd.directv.mpeg-tts,http://www.iana.org/assignments/media-types/video/vnd.directv.mpeg-tts,
 video/vnd.dlna.mpeg-tts,video,vnd.dlna.mpeg-tts,http://www.iana.org/assignments/media-types/video/vnd.dlna.mpeg-tts,
@@ -2377,7 +2378,7 @@ video/vnd.iptvforum.ttsavc,video,vnd.iptvforum.ttsavc,http://www.iana.org/assign
 video/vnd.iptvforum.ttsmpeg2,video,vnd.iptvforum.ttsmpeg2,http://www.iana.org/assignments/media-types/video/vnd.iptvforum.ttsmpeg2,
 video/vnd.motorola.video,video,vnd.motorola.video,http://www.iana.org/assignments/media-types/video/vnd.motorola.video,
 video/vnd.motorola.videop,video,vnd.motorola.videop,http://www.iana.org/assignments/media-types/video/vnd.motorola.videop,
-video/vnd.mpegurl,video,vnd.mpegurl,http://www.iana.org/assignments/media-types/video/vnd.mpegurl,m4u
+video/vnd.mpegurl,video,vnd.mpegurl,http://www.iana.org/assignments/media-types/video/vnd.mpegurl,mxu m4u
 video/vnd.ms-playready.media.pyv,video,vnd.ms-playready.media.pyv,http://www.iana.org/assignments/media-types/video/vnd.ms-playready.media.pyv,pyv
 video/vnd.nokia.interleaved-multimedia,video,vnd.nokia.interleaved-multimedia,http://www.iana.org/assignments/media-types/video/vnd.nokia.interleaved-multimedia,
 video/vnd.nokia.mp4vr,video,vnd.nokia.mp4vr,http://www.iana.org/assignments/media-types/video/vnd.nokia.mp4vr,
@@ -2390,7 +2391,7 @@ video/vnd.sealed.mpeg1,video,vnd.sealed.mpeg1,http://www.iana.org/assignments/me
 video/vnd.sealed.mpeg4,video,vnd.sealed.mpeg4,http://www.iana.org/assignments/media-types/video/vnd.sealed.mpeg4,
 video/vnd.sealed.swf,video,vnd.sealed.swf,http://www.iana.org/assignments/media-types/video/vnd.sealed.swf,
 video/vnd.sealedmedia.softseal.mov,video,vnd.sealedmedia.softseal.mov,http://www.iana.org/assignments/media-types/video/vnd.sealedmedia.softseal.mov,
-video/vnd.uvvu.mp4,video,vnd.uvvu.mp4,http://www.iana.org/assignments/media-types/video/vnd.uvvu.mp4,uvvu
+video/vnd.uvvu.mp4,video,vnd.uvvu.mp4,http://www.iana.org/assignments/media-types/video/vnd.uvvu.mp4,uvu uvvu
 video/vnd.youtube.yt,video,vnd.youtube.yt,http://www.iana.org/assignments/media-types/video/vnd.youtube.yt,
 video/vnd.vivo,video,vnd.vivo,http://www.iana.org/assignments/media-types/video/vnd.vivo,viv
 video/VP8,video,VP8,http://www.iana.org/assignments/media-types/video/VP8,

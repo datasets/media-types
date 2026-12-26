@@ -48,7 +48,8 @@
           },
           {
             "name": "Extensions",
-            "type": "string"
+            "type": "string",
+            "description": "File extensions Apache's list gives for the type, separated by spaces, for example \"doc dot\"; empty where it gives none"
           }
         ]
       }
