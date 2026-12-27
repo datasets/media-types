@@ -58,6 +58,148 @@
   "collection": "reference-data",
   "views": [
     {
+      "name": "vendor-file-types",
+      "title": "Yamaha has 10 official file types, Nintendo has two, and mobile phone standards have more than 80",
+      "description": "Registered media types by the organisation or format family in their name, for the four largest and some familiar names.",
+      "resources": [
+        "media-types"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "test(/^vnd\\./, datum.Subtype)"
+          },
+          {
+            "calculate": "split(replace(slice(datum.Subtype, 4), /[.+-].*$/, ''), '|')[0]",
+            "as": "v"
+          },
+          {
+            "filter": {
+              "field": "v",
+              "oneOf": [
+                "3gpp",
+                "openxmlformats",
+                "ms",
+                "oma",
+                "nokia",
+                "motorola",
+                "dolby",
+                "yamaha",
+                "nintendo"
+              ]
+            }
+          },
+          {
+            "calculate": "{\"3gpp\": \"3GPP (mobile networks)\", \"openxmlformats\": \"Word, Excel, PowerPoint\", \"ms\": \"Microsoft (other)\", \"oma\": \"Open Mobile Alliance\", \"nokia\": \"Nokia\", \"motorola\": \"Motorola\", \"dolby\": \"Dolby\", \"yamaha\": \"Yamaha\", \"nintendo\": \"Nintendo\"}[datum.v]",
+            "as": "Name"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "Name"
+            ]
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "Name",
+            "type": "nominal",
+            "sort": {
+              "field": "n",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelFontSize": 13,
+              "labelLimit": 300
+            }
+          },
+          "x": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": null,
+            "scale": {
+              "domain": [
+                0,
+                95
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.Name == 'Yamaha' || datum.Name == 'Nintendo'",
+                  "value": "#f97316"
+                },
+                "value": "#111827"
+              },
+              "tooltip": [
+                {
+                  "field": "Name",
+                  "type": "nominal",
+                  "title": "Family"
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "Media types"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6
+            },
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative"
+              }
+            }
+          }
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 6
+          },
+          "text": {
+            "fontSize": 13,
+            "color": "#111827"
+          }
+        }
+      }
+    },
+    {
       "name": "types-by-top-level",
       "title": "Three in four registered media types are application formats",
       "description": "Number of IANA-registered media types under each top-level type.",
